@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Votre agence | Voyages au Niger</title>
+    <meta name="description" content="Circuits guidés et voyages sur mesure au Niger.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { brun: '#592d05', orange: '#f28526', creme: '#fdf5ec' }, fontFamily: { sans: ['Poppins', 'sans-serif'] } } } }</script>
+    <style>
+        section {
+            scroll-margin-top: 5rem
+        }
+
+        .ph {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(160deg, #f7b45c, #c2651d 55%, #592d05)
+        }
+
+        .ph img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .8s
+        }
+
+        article:hover img,
+        .vue:hover img {
+            transform: scale(1.1)
+        }
+
+        @media (prefers-reduced-motion:no-preference) {
+            .cache {
+                opacity: 0;
+                translate: 0 40px
+            }
+
+            .revele {
+                transition: opacity .8s, translate .8s
+            }
+
+            .defile {
+                animation: defile 25s linear infinite
+            }
+
+            .defile:hover {
+                animation-play-state: paused
+            }
+
+            @keyframes defile {
+                to {
+                    transform: translateX(-50%)
+                }
+            }
+        }
+    </style>
+</head>
+
+<body class="font-sans text-brun bg-creme">
+    <header class="sticky top-0 z-30 bg-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-5 py-2 flex flex-wrap justify-between items-center gap-3">
+            <a href="#accueil" class="flex items-center gap-2 font-extrabold text-xl"><img src="images/logo.jpg" alt=""
+                    class="h-12" onerror="this.remove()"><span class="nom">Amassakoul</span></a>
+            <button id="burger" class="lg:hidden border-2 border-brun px-4 py-2" aria-expanded="false">Menu</button>
+            <nav id="menu"
+                class="hidden lg:flex w-full lg:w-auto flex-col lg:flex-row gap-2 lg:gap-7 lg:items-center font-semibold">
+                <a href="#accueil" class="py-2 border-b-4 border-transparent hover:border-orange">Accueil</a><a
+                    href="#agence" class="py-2 border-b-4 border-transparent hover:border-orange">L’agence</a><a
+                    href="#circuits" class="py-2 border-b-4 border-transparent hover:border-orange">Circuits</a><a
+                    href="#galerie" class="py-2 border-b-4 border-transparent hover:border-orange">Galerie</a><a
+                    href="#contact" class="py-2 border-b-4 border-transparent hover:border-orange">Contact</a><a
+                    href="#contact" class="bg-orange px-6 py-3 text-center">Réserver →</a></nav>
+        </div>
+    </header>
+
+    <section id="accueil" class="relative bg-brun text-white border-b-8 border-orange overflow-hidden">
+        <div class="ph !absolute inset-0 opacity-0"><img src="images/hero1.jpg" alt="" onerror="this.remove()"></div>
+        <div class="relative max-w-6xl mx-auto px-5 py-16 md:py-24 grid md:grid-cols-[1.2fr_1fr] gap-12 items-center">
+            <div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-none">Partez à la rencontre du <em
+                        class="text-orange">vrai Niger</em></h1>
+                <p class="my-7 text-lg text-white/85">Des circuits guidés et des séjours sur mesure, préparés avec des
+                    gens du pays.</p>
+                <div class="flex flex-wrap gap-4"><a href="#circuits"
+                        class="inline-flex items-stretch font-bold bg-orange text-brun hover:-translate-y-1 transition"><span
+                            class="px-6 py-4">Voir les circuits</span><span class="px-5 py-4 bg-black/10"
+                            aria-hidden="true">→</span></a><a href="#agence"
+                        class="inline-flex items-stretch font-bold border-2 border-white/40 hover:-translate-y-1 transition"><span
+                            class="px-6 py-4">L’agence</span><span class="px-5 py-4 bg-black/10"
+                            aria-hidden="true">→</span></a></div>
+            </div>
+            <div class="bg-white text-brun p-3 shadow-2xl">
+                <div class="ph h-80 md:h-96"><img src="images/Giraffe_koure_niger_2006.jpg" alt="" onerror="this.remove()"></div>
+                <div class="p-4"><span class="text-orange font-bold">Circuit à la une</span>
+                    <p class="text-2xl font-extrabold">Girafes de Kouré</p>
+                    <p>Une journée au départ de Niamey</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="agence" class="max-w-6xl mx-auto px-5 py-24 grid md:grid-cols-2 gap-14 items-center">
+        <div class="grid grid-cols-2 gap-5">
+            <div class="ph h-96 row-span-2 !h-full min-h-[24rem]"><img src="images/hero2.jpg" alt=""
+                    onerror="this.remove()"></div>
+            <div class="ph h-48"><img src="images/hero1.jpg" alt="" onerror="this.remove()"></div>
+            <div class="ph h-48"><img src="images/hero3.jpg" alt="" onerror="this.remove()"></div>
+            <div class="ph h-40 col-span-2"><img src="images/hero7.jpg" alt="" onerror="this.remove()"></div>
+        </div>
+        <div>
+            <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Voyager au Niger <em class="text-orange">avec
+                    des gens d’ici</em></h2>
+            <p class="my-6 text-lg">Itinéraire, transport, guide et rencontres : nous organisons votre séjour, vous en
+                choisissez le rythme.</p>
+            <ul class="grid grid-cols-2 gap-4">
+                <li class="bg-white border border-brun/10 p-4 flex items-center gap-4 font-bold"><span
+                        class="bg-orange w-12 h-12 grid place-items-center text-2xl" aria-hidden="true">⛰</span>Nature
+                </li>
+                <li class="bg-white border border-brun/10 p-4 flex items-center gap-4 font-bold"><span
+                        class="bg-orange w-12 h-12 grid place-items-center text-2xl"
+                        aria-hidden="true">🏛</span>Patrimoine</li>
+                <li class="bg-white border border-brun/10 p-4 flex items-center gap-4 font-bold"><span
+                        class="bg-orange w-12 h-12 grid place-items-center text-2xl"
+                        aria-hidden="true">🤝</span>Rencontres</li>
+                <li class="bg-white border border-brun/10 p-4 flex items-center gap-4 font-bold"><span
+                        class="bg-orange w-12 h-12 grid place-items-center text-2xl" aria-hidden="true">🧭</span>Sur
+                    mesure</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="bg-brun text-white py-20">
+        <div class="max-w-6xl mx-auto px-5">
+            <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">L’agence <em class="text-orange">en quelques
+                    chiffres</em></h2>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+                <div class="bg-white/10 p-6 border-b-4 border-orange"><strong class="block text-5xl">XX</strong>Années
+                    d’expérience</div>
+                <div class="bg-white/10 p-6 border-b-4 border-orange"><strong
+                        class="block text-5xl">XX</strong>Voyageurs accompagnés</div>
+                <div class="bg-white/10 p-6 border-b-4 border-orange"><strong class="block text-5xl">XX</strong>Circuits
+                    proposés</div>
+                <div class="bg-white/10 p-6 border-b-4 border-orange"><strong class="block text-5xl">XX</strong>Guides
+                    partenaires</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="circuits" class="max-w-6xl mx-auto px-5 py-24">
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Choisissez <em class="text-orange">votre
+                circuit</em></h2>
+        <div class="grid md:grid-cols-3 gap-7 mt-12">
+            <article class="shadow-xl flex flex-col bg-white">
+                <div class="ph h-56"><img src="images/girafes.jfif" alt="" onerror="this.remove()"></div>
+                <div class="p-6 grow flex flex-col border-t-4 border-dashed border-orange"><span
+                        class="text-orange font-bold">1 journée</span>
+                    <h3 class="text-2xl font-extrabold">Girafes de Kouré</h3>
+                    <ul class="my-4 grow">
+                        <li class='py-2 border-b border-current/10'>✓ Transport depuis Niamey</li>
+                        <li class='py-2 border-b border-current/10'>✓ Guide local</li>
+                        <li class='py-2 border-b border-current/10'>✓ Observation des girafes</li>
+                    </ul>
+                    <p class="text-3xl font-extrabold mb-4">45 000 FCFA</p><a href="#contact"
+                        data-offre="Girafes de Kouré"
+                        class="bg-orange text-brun text-center font-bold py-4">Réserver</a>
+                </div>
+            </article>
+            <article class="shadow-xl flex flex-col bg-white md:-translate-y-4">
+                <div class="ph h-56"><img src="images/fleuve_niger.jfif" alt="" onerror="this.remove()"></div>
+                <div class="p-6 grow flex flex-col border-t-4 border-dashed border-orange"><span
+                        class="text-orange font-bold">2 jours</span>
+                    <h3 class="text-2xl font-extrabold">Niamey et le fleuve</h3>
+                    <ul class="my-4 grow">
+                        <li class='py-2 border-b border-current/10'>✓ Musée et grand marché</li>
+                        <li class='py-2 border-b border-current/10'>✓ Balade en pirogue</li>
+                        <li class='py-2 border-b border-current/10'>✓ Cuisine locale</li>
+                    </ul>
+                    <p class="text-3xl font-extrabold mb-4">95 000 FCFA</p><a href="#contact"
+                        data-offre="Niamey et le fleuve"
+                        class="bg-orange text-brun text-center font-bold py-4">Réserver</a>
+                </div>
+            </article>
+            <article class="shadow-xl flex flex-col bg-brun text-white">
+                <div class="ph h-56"><img src="images/Dine.jpg" alt="" onerror="this.remove()"></div>
+                <div class="p-6 grow flex flex-col border-t-4 border-dashed border-orange"><span
+                        class="text-orange font-bold">Au choix</span>
+                    <h3 class="text-2xl font-extrabold">Sur mesure</h3>
+                    <ul class="my-4 grow">
+                        <li class='py-2 border-b border-current/10'>✓ Vos dates</li>
+                        <li class='py-2 border-b border-current/10'>✓ Votre rythme</li>
+                        <li class='py-2 border-b border-current/10'>✓ Devis personnalisé</li>
+                    </ul>
+                    <p class="text-3xl font-extrabold mb-4">Sur devis</p><a href="#contact" data-offre="Sur mesure"
+                        class="bg-orange text-brun text-center font-bold py-4">Réserver</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="galerie" class="bg-white py-24">
+        <div class="max-w-6xl mx-auto px-5">
+            <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Le voyage <em class="text-orange">en
+                    images</em></h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 auto-rows-[170px] md:auto-rows-[240px] gap-5 mt-10"><button
+                    class="vue overflow-hidden col-span-2 row-span-2" aria-label="Agrandir la photo 1">
+                    <div class="ph h-full"><img src="images/hero8.jpg" alt="" onerror="this.remove()"></div>
+                </button><button class="vue overflow-hidden " aria-label="Agrandir la photo 2">
+                    <div class="ph h-full"><img src="images/IMG-20261225-WA0006.jpg" alt="" onerror="this.remove()"></div>
+                </button><button class="vue overflow-hidden " aria-label="Agrandir la photo 3">
+                    <div class="ph h-full"><img src="images/IMG-20261225-WA0014.jpg" alt="" onerror="this.remove()"></div>
+                </button><button class="vue overflow-hidden " aria-label="Agrandir la photo 4">
+                    <div class="ph h-full"><img src="images/IMG-20261225-WA0012.jpg" alt="" onerror="this.remove()"></div>
+                </button><button class="vue overflow-hidden " aria-label="Agrandir la photo 5">
+                    <div class="ph h-full"><img src="images/IMG-20261225-WA0011.jpg" alt="" onerror="this.remove()"></div>
+                </button></div>
+        </div>
+    </section>
+    <dialog id="zoom" class="bg-transparent backdrop:bg-black/90"><img id="grand" alt="Photo agrandie"
+            class="max-h-[80vh] max-w-[90vw]">
+        <form method="dialog" class="text-center mt-3"><button class="bg-orange font-bold px-6 py-3">Fermer</button>
+        </form>
+    </dialog>
+
+    <section class="py-20 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-5 mb-10">
+            <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Nos <em class="text-orange">partenaires</em>
+            </h2>
+        </div>
+        <div class="defile flex w-max gap-5 pr-5">
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 1</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 2</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 3</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 4</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 5</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 6</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 1</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 2</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 3</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 4</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 5</div>
+            <div
+                class="bg-white border border-brun/10 w-52 h-28 shrink-0 grid place-items-center font-bold text-brun/50">
+                Partenaire 6</div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-brun text-white py-24">
+        <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Préparons <em class="text-orange">votre
+                        départ</em></h2>
+                <p class="my-6 text-lg">Remplissez la demande : elle s’ouvre dans WhatsApp, prête à envoyer.</p>
+            </div>
+            <form id="form" class="bg-white text-brun p-6 grid gap-4"><input id="prenom" required
+                    placeholder="Votre nom" aria-label="Votre nom"
+                    class="w-full border-2 border-brun/15 p-3 text-brun bg-white"><select id="offre"
+                    aria-label="Circuit" class="w-full border-2 border-brun/15 p-3 text-brun bg-white">
+                    <option>Girafes de Kouré</option>
+                    <option>Niamey et le fleuve</option>
+                    <option>Sur mesure</option>
+                </select>
+                <div class="grid grid-cols-2 gap-4"><input id="date" type="date" required aria-label="Date"
+                        class="w-full border-2 border-brun/15 p-3 text-brun bg-white"><input id="nb" type="number"
+                        min="1" value="2" required aria-label="Voyageurs"
+                        class="w-full border-2 border-brun/15 p-3 text-brun bg-white"></div>
+                <p id="total" aria-live="polite" class="bg-creme p-4 font-extrabold text-xl"></p><button
+                    class="bg-orange font-bold py-4">Envoyer sur WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="bg-orange py-7">
+        <div class="max-w-6xl mx-auto px-5 flex flex-wrap justify-between items-center gap-4">
+            <p class="text-2xl font-extrabold">Votre prochain voyage <em>commence ici</em></p><a href="#contact"
+                class="inline-flex items-stretch font-bold bg-brun text-white hover:-translate-y-1 transition"><span
+                    class="px-6 py-4">Demander un devis</span><span class="px-5 py-4 bg-black/10"
+                    aria-hidden="true">→</span></a>
+        </div>
+    </div>
+    <footer class="bg-brun text-white/85">
+        <div class="max-w-6xl mx-auto px-5 py-14 grid md:grid-cols-3 gap-8">
+            <div>
+                <p class="nom text-2xl font-extrabold">Votre agence</p>
+                <p class="mt-3">Voyages guidés et sur mesure au Niger.</p>
+            </div>
+            <div class="flex flex-col gap-2"><b>Explorer</b><a href="#agence">L’agence</a><a
+                    href="#circuits">Circuits</a><a href="#galerie">Galerie</a></div>
+            <div class="flex flex-col gap-2"><b>Contact</b><span>Niamey, Niger</span><a id="mail"></a></div>
+        </div>
+    </footer>
+    <a id="wa" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"
+        class="fixed bottom-5 right-5 z-30 bg-green-600 text-white font-bold rounded-full px-5 py-4 shadow-xl">WhatsApp</a>
+    <script>
+        // ===== RÉGLAGES DU CLIENT =====
+        const NOM = 'Amassakoul', TEL = '22700000000', EMAIL = 'contact@exemple.com';
+        const PRIX = { 'Girafes de Kouré': 45000, 'Niamey et le fleuve': 95000 };
+        const $ = id => document.getElementById(id), tous = s => document.querySelectorAll(s);
+        const wa = t => 'https://wa.me/' + TEL + '?text=' + encodeURIComponent(t);
+        tous('.nom').forEach(e => e.textContent = NOM); document.title = NOM + ' | Voyages au Niger';
+        $('mail').textContent = EMAIL; $('mail').href = 'mailto:' + EMAIL; $('wa').href = wa('Bonjour, j’ai une question.');
+        $('burger').onclick = () => $('burger').setAttribute('aria-expanded', !$('menu').classList.toggle('hidden'));
+        $('menu').onclick = () => $('menu').classList.add('hidden');
+        function total() { const p = PRIX[$('offre').value]; $('total').textContent = p ? 'Estimation : ' + (p * Math.max(1, +$('nb').value)).toLocaleString('fr-FR') + ' FCFA' : 'Prix sur devis' }
+        $('offre').onchange = total; $('nb').oninput = total; total();
+        tous('[data-offre]').forEach(a => a.onclick = () => { $('offre').value = a.dataset.offre; total() });
+        $('date').min = new Date().toISOString().slice(0, 10);
+        $('form').onsubmit = e => { e.preventDefault(); window.open(wa(`Bonjour, je suis ${$('prenom').value}. Circuit : ${$('offre').value}. Date : ${$('date').value}. Voyageurs : ${$('nb').value}.`), '_blank') };
+        tous('.vue').forEach(b => b.onclick = () => { const i = b.querySelector('img'); if (i) { $('grand').src = i.src; $('zoom').showModal() } });
+        const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('cache'); obs.unobserve(e.target) } }), { threshold: .1 });
+        tous('h2, article, .vue, section li').forEach(e => { e.classList.add('cache', 'revele'); obs.observe(e) });
+    </script>
+</body>
+
+</html>
